@@ -54,7 +54,7 @@ https://youtu.be/44vWgvT_wQc
 
 **1. As a device in MQTT list**
 
-![4](https://github.com/Jarnsen/Solar2MQTT-Home-Assistant/assets/15807572/0469b123-a505-4977-8b05-1776b8dac098)
+![image](https://github.com/Jarnsen/EPEver-HA-Discovery-Wiki/assets/15807572/e2529323-ea09-4f5b-bb1c-57806ee80639)
 
 
 
