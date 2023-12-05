@@ -55,7 +55,7 @@ https://youtu.be/44vWgvT_wQc
 **1. As a device in MQTT list**
 
 ![image](https://github.com/Jarnsen/EPEver-HA-Discovery-Wiki/assets/15807572/e2529323-ea09-4f5b-bb1c-57806ee80639)
-
+There are so many devices created as EPEvers are connected in series to the ESP. The prerequisite is that the ID was assigned correctly in EPEver and was configured correctly in EPEver2MQTT. According to SoftwareCrash, 6 EPEvers are possible in stable operation.
 
 
 **2. The device itself**
