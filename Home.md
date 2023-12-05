@@ -60,18 +60,19 @@ https://youtu.be/44vWgvT_wQc
 
 **2. The device itself**
 
-![image](https://github.com/Jarnsen/Solar2MQTT-Home-Assistant/assets/15807572/fdb01b83-3373-4861-a6b6-b0890a15d4b3)
-![image](https://github.com/Jarnsen/Solar2MQTT-Home-Assistant/assets/15807572/4be9e998-352a-46fc-a380-d19f8d836764)
-
+![image](https://github.com/Jarnsen/EPEver-HA-Discovery-Wiki/assets/15807572/244c1da2-a166-41a6-8f88-e8ef5613d46a)
+![image](https://github.com/Jarnsen/EPEver-HA-Discovery-Wiki/assets/15807572/a1aa35bd-d1ec-4a0a-91ac-baa096c38d6b)
+![image](https://github.com/Jarnsen/EPEver-HA-Discovery-Wiki/assets/15807572/f53335cf-aeb4-4381-a28f-920a1f247dc8)
+![image](https://github.com/Jarnsen/EPEver-HA-Discovery-Wiki/assets/15807572/5364cf4e-5860-4f29-9369-24d9556878b2)
 
 
 
 
 **3. In the dashboard**
 
-![image](https://github.com/Jarnsen/Solar2MQTT-Home-Assistant/assets/15807572/c0322e9b-1f2e-4eeb-b82d-535642d53d72)
-![image](https://github.com/Jarnsen/Solar2MQTT-Home-Assistant/assets/15807572/bcff0937-ddb3-4f6e-bb52-e20c20b0aa8c)
-
+![image](https://github.com/Jarnsen/EPEver-HA-Discovery-Wiki/assets/15807572/387ddbf6-c29f-4dd1-8665-f90ce8632ad5)
+![image](https://github.com/Jarnsen/EPEver-HA-Discovery-Wiki/assets/15807572/ddce7d6e-0a44-43b9-bd8d-e7a292d830c4)
+![image](https://github.com/Jarnsen/EPEver-HA-Discovery-Wiki/assets/15807572/0284f976-feca-43df-88a4-989d21ed025c)
 
 # If there no data in the dashboard, reboot Home Assistant!!!
 
